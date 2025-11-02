@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi página web personal - Juan Camilo Cáceres</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <style>
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f8f9fa;
+        color: #333;
+      }
+
+      nav {
+        background-color: white;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .nav-link {
+        color: #333 !important;
+      }
+
+      .nav-link:hover {
+        color: #007bff !important;
+      }
+
+      .profile-section {
+        padding: 40px 0;
+      }
+
+      .profile-img {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        object-fit: cover;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      }
+
+      .social-icons i {
+        font-size: 1.3rem;
+        margin-right: 12px;
+        color: #007bff;
+      }
+
+      .social-icons i:hover {
+        color: #0056b3;
+      }
+
+      .section-title {
+        font-weight: bold;
+        color: #1f2833;
+        margin-top: 20px;
+      }
+
+      .interest-img {
+        width: 100%;
+        border-radius: 10px;
+        margin-bottom: 10px;
+      }
+
+      .interest-card {
+        border: none;
+        background-color: #fff;
+        border-radius: 10px;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+        transition: transform 0.2s ease-in-out;
+      }
+
+      .interest-card:hover {
+        transform: scale(1.03);
+      }
+
+      .fav-list {
+        margin-top: 10px;
+        margin-left: 20px;
+      }
+
+      .fav-list li {
+        margin-bottom: 5px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+      <div class="container">
+        <a class="navbar-brand font-weight-bold" href="#">Mi página web personal</a>
+        <div class="collapse navbar-collapse justify-content-end">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="#about">Sobre mí</a></li>
+            <li class="nav-item"><a class="nav-link" href="#interests">Intereses</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Perfil -->
+    <div class="container profile-section" id="about">
+      <div class="row align-items-center">
+        <div class="col-md-4 text-center">
+          <img
+            src="https://ashisheditz.com/wp-content/uploads/2024/03/cool-anime-pfp-demon-slayer-HD.jpg"
+            alt="Foto de perfil"
+            class="profile-img mb-3"
+          />
+          <h3>Juan Camilo Cáceres</h3>
+          <p class="text-muted">Estudiante de Ingeniería de Sistemas</p>
+          <div class="social-icons">
+            <a href="https://github.com/JuanCamilo04" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.instagram.com/juancamilocp/" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-md-8">
+          <h4 class="section-title">Sobre mí</h4>
+          <p>
+            ¡Hola! Soy Juan Camilo Cáceres. Me apasiona la música, el deporte, las
+            películas y los videojuegos. Me considero una persona curiosa, creativa y dedicada
+            a aprender constantemente sobre tecnología y cultura popular.
+          </p>
+          <p>
+            En mi tiempo libre disfruto escuchar a Imagine Dragons,
+            seguir los partidos del Real Madrid y ver películas o jugar videojuegos
+            del universo de Spider-Man. Estas tres cosas me inspiran
+            a mantenerme motivado y disfrutar cada día.
+          </p>
+
+          <!-- Lista de elementos -->
+          <ul class="fav-list">
+            <li>Banda favorita: Imagine Dragons</li>
+            <li>Equipo favorito: Real Madrid</li>
+            <li>Superhéroe favorito: Spider-Man</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Intereses -->
+    <div class="container" id="interests">
+      <h4 class="section-title text-center mb-4">Mis Intereses</h4>
+      <div class="row">
+        <!-- Imagine Dragons -->
+        <div class="col-md-4 mb-4">
+          <div class="card interest-card">
+            <img
+              src="https://i.scdn.co/image/ab6761610000e5ebab47d8dae2b24f5afe7f9d38"
+              alt="Imagine Dragons"
+              class="interest-img"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Imagine Dragons</h5>
+              <p class="card-text">
+                Mi banda favorita, con un sonido único que combina rock,
+                electrónica y mensajes inspiradores.
+              </p>
+              <a href="https://www.imaginedragonsmusic.com" target="_blank"
+                >Sitio oficial</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Real Madrid -->
+        <div class="col-md-4 mb-4">
+          <div class="card interest-card">
+            <img
+              src="https://images.topps.com/v3/assets/bltc7206971cb4b2bfc/blte2d61a94202b5ce5/682c56d8d8c0265f321c41fe/Hero_Banner_(Logo).png"
+              alt="Real Madrid"
+              class="interest-img"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Real Madrid</h5>
+              <p class="card-text">
+                El mejor club del mundo, símbolo de historia, grandeza y
+                excelencia deportiva.
+              </p>
+              <a href="https://www.realmadrid.com" target="_blank"
+                >Visitar web</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Spider-Man -->
+        <div class="col-md-4 mb-4">
+          <div class="card interest-card">
+            <img
+              src="https://i.pinimg.com/736x/dd/b5/0f/ddb50f1c9804f5ff12ba803d476306cd.jpg"
+              alt="Spider-Man"
+              class="interest-img"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Spider-Man</h5>
+              <p class="card-text">
+                Mi superhéroe favorito, ejemplo de responsabilidad y sacrificio
+                por el bien común.
+              </p>
+              <a
+                href="https://www.marvel.com/characters/spider-man-peter-parker"
+                target="_blank"
+                >Ver más</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contacto -->
+    <div class="container my-5" id="contact">
+      <h4 class="section-title text-center mb-4">Contáctame</h4>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <div class="form-group">
+              <label for="name">Nombre</label>
+              <input
+                type="text"
+                id="name"
+                class="form-control"
+                placeholder="Tu nombre"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Correo electrónico</label>
+              <input
+                type="email"
+                id="email"
+                class="form-control"
+                placeholder="tucorreo@ejemplo.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="message">Mensaje</label>
+              <textarea
+                id="message"
+                class="form-control"
+                rows="3"
+                placeholder="Escribe un mensaje"
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              Enviar
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
